@@ -5,22 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A local-first, interactive English learning platform for Grade 5.">
   <title>BrightSteps English | Grade 5</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=platform-2026-12-07">
 </head>
 <body>
+  <div class="sky-glow sky-glow-one" aria-hidden="true"></div>
+  <div class="sky-glow sky-glow-two" aria-hidden="true"></div>
   <a class="skip-link" href="#activities">Skip to activities</a>
-  <main>
+  <main class="site-shell">
     <header class="hero">
-      <div class="brand"><span aria-hidden="true">✦</span> BrightSteps English</div>
+      <nav class="topbar" aria-label="Main navigation"><div class="brand"><span aria-hidden="true">✦</span> BrightSteps English</div><div class="nav-status"><span>GRADE 5</span><span>PLAY &amp; PRACTISE</span></div></nav>
       <div class="hero-grid">
         <div>
-          <p class="eyebrow">GRADE 5 • LOCAL LEARNING LAB</p>
-          <h1>Learn English through everyday missions.</h1>
-          <p class="hero-copy">Choose a theme, play short games, and build confidence with useful English for school, home, friends, and the wider world.</p>
+          <p class="eyebrow">ENGLISH QUEST HUB</p>
+          <h1>Pick a world.<br>Play your English.</h1>
+          <p class="hero-copy">Short missions, game challenges, and useful English for the real world — all in one player space.</p>
           <div class="hero-actions"><a class="primary-link" href="#activities">Start a mission</a><button class="text-button" id="sound-toggle" type="button">Sound: on</button></div>
+          <div class="hero-badges" aria-label="Platform features"><span>10 learning worlds</span><span>Arcade challenges</span><span>Progress saved here</span></div>
         </div>
+        <div class="hero-stage" aria-hidden="true"><div class="stage-ring ring-one"></div><div class="stage-ring ring-two"></div><div class="stage-planet"><span>ABC</span></div><div class="stage-card card-one">WORD<br>QUEST</div><div class="stage-card card-two">LEVEL<br>UP</div><div class="stage-spark spark-one">✦</div><div class="stage-spark spark-two">✦</div></div>
         <aside class="progress-card" aria-label="Your local progress">
-          <span class="progress-label">YOUR LOCAL PROGRESS</span>
+          <span class="progress-label">PLAYER PROGRESS</span>
           <strong id="score-total">0</strong><span>stars collected</span>
           <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
           <p id="progress-copy">Complete a mission to collect your first star.</p>
@@ -30,7 +34,7 @@
     </header>
 
     <section class="learning-map" aria-labelledby="map-title">
-      <div class="section-heading"><div><p class="eyebrow">LEARNING MAP</p><h2 id="map-title">Pick a place to explore</h2></div><p>Each theme has a word game, a real-life choice, and a listening challenge.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR WORLD</p><h2 id="map-title">Your next English mission</h2></div><p>Every world has quick challenges built around useful words, everyday situations, and listening.</p></div>
       <div id="theme-grid" class="theme-grid" role="list"></div>
     </section>
 
@@ -49,7 +53,7 @@
     </section>
 
     <section class="lesson-recap" id="lesson-recap" aria-labelledby="lesson-recap-title">
-      <div class="section-heading"><div><p class="eyebrow">LESSON RECAP • 4 DECEMBER 2026</p><h2 id="lesson-recap-title">Aquarium Explorer</h2></div><p>Revisit the reading, sea-creature vocabulary, and clear English choices from the latest lesson.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">BONUS RECAP • 4 DECEMBER 2026</p><h2 id="lesson-recap-title">Aquarium Explorer</h2></div><p>Revisit the reading, sea-creature vocabulary, and clear English choices from the latest lesson.</p></div>
       <article class="lesson-card" id="lesson-card" aria-live="polite"></article>
     </section>
 
@@ -74,7 +78,7 @@
     </section>
   </main>
   <footer><span>BrightSteps is a local-first practice space.</span><span>Your progress stays in this browser on this device.</span></footer>
-  <script src="app.js?v=lesson-2026-12-04"></script>
+  <script src="app.js?v=platform-2026-12-07"></script>
   <script type="module" src="arcade.js?v=7481b2f"></script>
 </body>
 </html>
