@@ -54,3 +54,21 @@
 .chess-quest .game-footer { margin:15px 0 0; color:#74809e; }
 @media (max-width:760px) { .chess-hero { flex-direction:column; }.chess-level { width:100%; grid-template-columns:auto 1fr; align-items:center; }.chess-level small { grid-column:1 / -1; }.chess-scoreboard { grid-template-columns:repeat(3,1fr); }.chess-scoreboard p { grid-column:1 / -1; }.chess-game-grid { grid-template-columns:1fr; }.chess-panel { order:-1; }.chess-restart { margin-left:0; } }
 @media (max-width:470px) { .chess-hero { padding:20px; }.chess-hero h3 { font-size:2rem; }.chess-scoreboard { grid-template-columns:repeat(3,1fr); padding:12px; }.chess-scoreboard>div { padding:8px; }.chess-scoreboard strong { font-size:1.1rem; }.chess-mode-row { display:grid; grid-template-columns:1fr 1fr; }.chess-mode-row .mode-button,.chess-restart { justify-content:center; margin:0; }.chess-restart { grid-column:1 / -1; }.chess-game-grid { padding:13px; }.chess-panel { padding:18px; }.chess-quest .chess-square { font-size:1.45rem; } }
+.chess-lobby-body { display:grid; grid-template-columns:minmax(230px,.8fr) minmax(440px,1.2fr); gap:24px; padding:clamp(20px,3vw,32px); border:1px solid #e6eaff; border-top:0; border-radius:0 0 19px 19px; background:linear-gradient(135deg,#fbfcff,#f1f3ff); }
+.chess-lobby-intro h4 { margin:5px 0 9px; color:#17234c; font-size:1.45rem; }
+.chess-lobby-intro>p:not(.panel-eyebrow) { margin:0; color:#596685; line-height:1.55; }
+.chess-lobby-rule { display:grid; grid-template-columns:28px 1fr; gap:10px 11px; margin-top:20px; padding:15px; border-radius:13px; background:#fff; box-shadow:0 7px 17px #233a8210; }
+.chess-lobby-rule span { display:grid; width:28px; height:28px; place-items:center; border-radius:9px; color:#fff; background:#465ac1; font-size:.78rem; font-weight:900; }
+.chess-lobby-rule p { align-self:center; margin:0; color:#3d496a; font-size:.84rem; font-weight:700; }
+.chess-mission-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.chess-mission-card { display:flex; min-height:270px; flex-direction:column; align-items:flex-start; padding:18px; border:2px solid #dce2f8; border-radius:17px; color:#17234c; background:#fff; text-align:left; cursor:pointer; transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease; }
+.chess-mission-card:hover,.chess-mission-card:focus-visible { border-color:#5669c7; box-shadow:0 14px 24px #263c8e25; outline:none; transform:translateY(-5px); }
+.mission-icon { display:grid; width:48px; height:48px; place-items:center; border-radius:14px; color:#fff; background:linear-gradient(135deg,#344cb9,#7452c2); font-family:Georgia,'Times New Roman',serif; font-size:1.8rem; }
+.chess-mission-card.rook .mission-icon { color:#1f365c; background:linear-gradient(135deg,#ffd968,#ffad57); }
+.chess-mission-card.queen .mission-icon { background:linear-gradient(135deg,#3f937f,#6fe1bd); }
+.mission-label { margin-top:18px; color:#64719b; font-size:.67rem; font-weight:900; letter-spacing:.1em; }
+.chess-mission-card strong { margin-top:6px; font-size:1.06rem; line-height:1.2; }
+.chess-mission-card small { margin-top:9px; color:#64708d; font-size:.83rem; line-height:1.45; }
+.chess-mission-card b { margin-top:auto; padding-top:16px; color:#334cb6; font-size:.84rem; }
+@media (max-width:760px) { .chess-lobby-body { grid-template-columns:1fr; }.chess-mission-grid { grid-template-columns:repeat(3,minmax(160px,1fr)); overflow-x:auto; padding-bottom:5px; }.chess-mission-card { min-height:240px; } }
+@media (max-width:470px) { .chess-lobby-body { padding:18px; }.chess-mission-grid { grid-template-columns:1fr; overflow:visible; }.chess-mission-card { min-height:185px; }.mission-label { margin-top:12px; }.chess-mission-card b { margin-top:10px; } }
